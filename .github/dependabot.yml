@@ -11,7 +11,18 @@ updates:
   # npm packages.
   - package-ecosystem: 'npm'
     directories:
-      - '/packages/*/'
+      - /packages/*/
+      - /docs
+      - /
+      - /packages/create-sveltex
+      - /packages/sv-sveltex
+      - /packages/sveltex-language-server
+      - /packages/sveltex-math-language-server
+      - /packages/sveltex
+      - /packages/sveltex/tests/e2e/_template
+      - /packages/sveltex/tests/e2e/showcase
+      - /packages/tree-sitter-sveltex
+      - /packages/vscode-sveltex
     target-branch: 'dependencies'
     commit-message:
       prefix: 'build(deps)'
@@ -58,3 +69,8 @@ updates:
       github-actions:
         patterns:
           - '*'
+
+  - package-ecosystem: cargo
+    directory: /editors/zed
+    schedule:
+      interval: daily
